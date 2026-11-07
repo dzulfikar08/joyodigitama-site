@@ -14,6 +14,10 @@
       },
     },
   },
+  "overrides": {
+    "workerd": "1.20261104.1",
+    "wrangler": "4.158.0",
+  },
   "packages": {
     "@astrojs/compiler": ["@astrojs/compiler@2.13.1", "", {}, "sha512-f3FN83d2G/v32ipNClRKgYv30onQlMZX1vCeZMjPsMMPl1mDpmbl0+N5BYo4S/ofzqJyS5hvwacEo0CCVDn/Qg=="],
 
