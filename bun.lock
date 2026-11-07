@@ -10,7 +10,7 @@
         "astro": "^5.12.0",
       },
       "devDependencies": {
-        "wrangler": "^4.87.0",
+        "wrangler": "^4.158.0",
       },
     },
   },
